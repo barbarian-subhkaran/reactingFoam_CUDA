@@ -51,7 +51,7 @@ int main(int argc, char *argv[])
 {
     argList::addNote
     (
-        "Solver for combustion with chemical reactions"
+        "Solver for combustion with chemical reactions on Nvidia GPUs"
     );
 
     #include "postProcess.H"
