@@ -26,7 +26,7 @@ License
 Application
     reactingFoam_CUDA
 
-Group
+Author
     Subhkaran Singh 
 
 Description
