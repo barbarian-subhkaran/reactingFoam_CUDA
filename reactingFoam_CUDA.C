@@ -24,13 +24,13 @@ License
     along with OpenFOAM.  If not, see <http://www.gnu.org/licenses/>.
 
 Application
-    reactingFoam
+    reactingFoam_CUDA
 
 Group
-    grpCombustionSolvers
+    Subhkaran Singh 
 
 Description
-    Solver for combustion with chemical reactions.
+    Solver for combustion with chemical reactions on nVidia GPUS
 
 \*---------------------------------------------------------------------------*/
 
